@@ -82,6 +82,19 @@ Python and Streamlit application adapted from an API coursework project that int
 
 [GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web) | [Official FBI API documentation](https://www.fbi.gov/wanted/api) | [REST API endpoint](https://api.fbi.gov/wanted/v1/list)
 
+### Private Career Management & Analytics Application
+
+Personal full-stack career management application built with Python and Streamlit to organize job applications, interview preparation, documents, and career analytics.
+
+**Stack:** Python, Streamlit, SQLite, Supabase, PostgreSQL, pytest, GitHub Actions.
+
+- Built job tracking, matching and analytics modules, interview review tools, and document-generation and export workflows.
+- Developed a Supabase-backed cloud storage adapter and PostgreSQL schema migrations with owner-scoped Row Level Security policies, alongside local SQLite persistence.
+- Added automated tests for matching, analytics, cloud storage, data handling, compensation, and interview workflows, with GitHub Actions CI.
+- Designed the project to keep personal career information private; any public demonstration would use synthetic data.
+
+*Private repository. Source code and personal records are not publicly shared; cloud deployment and remote security-policy validation are not claimed here.*
+
 ## Project in Development
 
 ### Career HQ | Career Management Platform
