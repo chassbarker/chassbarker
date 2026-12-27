@@ -2,7 +2,7 @@
 
 ### Cloud Computing | AWS | AI Applications | DevOps | Software Development
 
-I'm a self-directed Cloud Computing student in San Antonio, graduating in December 2026 with a 3.7 GPA. I love technology and get a little obsessed with solving problems! Outside of class, I've built three independent applications using Python, AWS, automated testing, and GitHub Actions.
+I'm a self-directed problem solver and Cloud Computing graduate in San Antonio. I earned my Bachelor of Applied Technology in Cloud Computing with honors from Northwest Vista College in December 2026, with a 3.7 GPA. I love technology and get a little obsessed with solving problems! Alongside my coursework, I've built three independent applications using Python, AWS, automated testing, and GitHub Actions.
 
 I also bring an 11-month web development internship and over four years of remote work experience. I'm looking for early-career cloud, DevOps, AI, or software development opportunities in San Antonio or remotely.
 
@@ -82,7 +82,7 @@ Completed an 11-month internship, including the summer cooperative education exp
 
 **Northwest Vista College | San Antonio, TX**
 
-- **Bachelor of Applied Technology, Cloud Computing** | Expected December 2026 | GPA: 3.7
+- **Bachelor of Applied Technology, Cloud Computing** | December 2026 | Graduated with Honors | GPA: 3.7/4.0
 - **Associate of Applied Science, Digital Media** | August 15, 2025 | Cum Laude
 - **Level 1 Certificate, Digital Media** | August 15, 2025
 
@@ -96,6 +96,7 @@ Completed an 11-month internship, including the summer cooperative education exp
 
 ## Honors and Recognition
 
+- **Graduated with Honors** | BAT in Cloud Computing, Northwest Vista College | 2026
 - **Cum Laude** | AAS in Digital Media, Northwest Vista College | 2025
 - **Creative Problem-Solving Skills Badge** | Northwest Vista College | August 8, 2025 | 10 participation hours recorded
 
