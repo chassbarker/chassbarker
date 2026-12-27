@@ -2,15 +2,13 @@
 
 ### Cloud Computing | Data Engineering | AWS | DevOps | AI Applications | Software Development
 
-I'm a self-directed problem solver and Cloud Computing graduate with honors from Northwest Vista College, with a 3.72 cumulative GPA, a 4.00 upper-division Cloud Computing GPA, and seven AWS Academy digital badges.
+I'm a self-directed problem solver and Cloud Computing graduate with honors from Northwest Vista College (December 2026). I love technology and get a little obsessed with solving problems! I'm passionate about troubleshooting, automation, and building reliable solutions through root cause analysis, industry best practices, testing, and continuous improvement.
 
-I'm passionate about troubleshooting, automation, and solving complex technical problems. My hands-on experience spans cloud engineering, data engineering, DevOps, AI applications, software development, and automated testing. I've built independent applications using Python, AWS, REST APIs, Supabase and PostgreSQL, Terraform and AWS SAM for infrastructure as code, and GitHub Actions for automated testing and deployment.
+**3.72 cumulative GPA | 4.00 upper-division GPA | 7 AWS Academy badges | 11-month hybrid web development internship**
 
-I also completed an 11-month hybrid web development internship, where I independently solved technical challenges and developed client-facing solutions deployed to production.
+**Core technologies:** AWS, Python, SQL, JavaScript, Supabase, PostgreSQL, Terraform, Docker, REST APIs, GitHub Actions, Selenium, and pytest.
 
-I believe in understanding the root cause of problems, following industry best practices, thoroughly testing solutions, and continuously improving. I love technology and get a little obsessed with solving problems!
-
-I'm seeking early-career cloud, data engineering, DevOps, AI, or software development opportunities in San Antonio or remotely.
+I'm seeking early-career cloud, data engineering, DevOps, AI, or software development roles in San Antonio or remotely.
 
 [Portfolio](https://www.chassidybarker.com/) | [LinkedIn](https://www.linkedin.com/in/chassidybarker) | [Credly](https://www.credly.com/users/chassidy-barker) | [Email](mailto:chassidybarker@gmail.com)
 
@@ -21,28 +19,16 @@ I'm seeking early-career cloud, data engineering, DevOps, AI, or software develo
 
 ## Featured Projects
 
-### 🔎 AI Log Anomaly Detector
-
-Python ML pipeline that flags unusual system logs with Isolation Forest and assigns separate rule-based severity levels to help prioritize review.
-
-**Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, pytest, GitHub Actions.
-
-- Built an interactive dashboard with sample, paste, and upload inputs, adjustable detection settings, and CSV/JSON exports.
-- Extracted six numeric features with configurable Isolation Forest thresholds and a fixed random seed for repeatable runs; kept anomaly detection separate from rule-based severity classification.
-- Documented a sample run that flagged four of 20 synthetic log entries, explaining the limitations of this demonstration rather than presenting the results as model accuracy.
-- Added automated tests, CodeQL scanning, and dependency monitoring.
-- Containerized the dashboard with a non-root runtime and health check; CI builds the image and tests CLI analysis and dashboard readiness.
-- Verified the Docker dashboard locally with sample log analysis and a CSV download.
-
-**Troubleshooting example:** When localhost refused to connect, I checked `docker ps -a` and found that no container existed. I started the image with port 8501 mapped to localhost, then verified the container was healthy and the dashboard worked.
-
-[Live Demo](https://chass-ai-log-anomaly-detector.streamlit.app/) | [GitHub](https://github.com/chassbarker/ai-log-anomaly-detector)
-
 ### 🤖 AI Appointment Scheduler V2.0
 
-Full-stack appointment application with Supabase authentication and PostgreSQL, an AWS serverless scheduling layer, and a conversational booking interface.
+Full-stack scheduling app with Supabase Auth, PostgreSQL Row Level Security, database conflict prevention, AWS Lambda, API Gateway, Terraform, and GitHub Actions CI/CD. The Python Selenium end-to-end workflow passed in about 26 seconds. The conversational interface is rules-based, with LLM integration planned.
 
-**Stack:** JavaScript, HTML/CSS, Supabase, PostgreSQL, AWS Lambda, API Gateway, Terraform, IAM, CloudWatch, GitHub Actions, Python, Selenium WebDriver.
+**Stack:** JavaScript, HTML/CSS, Supabase, PostgreSQL, AWS, Terraform, Python, Selenium.
+
+[Live Demo](https://chassbarker.github.io/ai-appointment-scheduler/) | [GitHub](https://github.com/chassbarker/ai-appointment-scheduler)
+
+<details>
+<summary>Technical details and evidence</summary>
 
 - Built appointment CRUD, search/filtering, date validation, Supabase Auth (registration, login, password recovery), and user-specific data access through PostgreSQL Row Level Security. [Database schema and RLS](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/supabase.sql).
 - Designed relational tables for appointments, providers, weekly availability, and time off; implemented database-level overlap prevention and scheduling constraints through SQL migrations. [Scheduling conflict migration](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/migration-prevent-scheduling-conflicts.sql).
@@ -54,76 +40,158 @@ Full-stack appointment application with Supabase authentication and PostgreSQL, 
 
 The conversational interface uses a deterministic flow; connecting an AI language model is a future improvement.
 
-[Live Demo](https://chassbarker.github.io/ai-appointment-scheduler/) | [GitHub](https://github.com/chassbarker/ai-appointment-scheduler)
+</details>
+
+### 🔎 AI Log Anomaly Detector
+
+ML log analysis pipeline using Isolation Forest, separate rule-based severity classification, and a Streamlit dashboard with CSV/JSON exports. Includes a non-root Docker container, automated tests, CodeQL, and dependency monitoring.
+
+**Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, pytest, GitHub Actions.
+
+[Live Demo](https://chass-ai-log-anomaly-detector.streamlit.app/) | [GitHub](https://github.com/chassbarker/ai-log-anomaly-detector)
+
+<details>
+<summary>Technical details and evidence</summary>
+
+- Built an interactive dashboard with sample, paste, and upload inputs, adjustable detection settings, and CSV/JSON exports.
+- Extracted six numeric features with configurable Isolation Forest thresholds and a fixed random seed for repeatable runs; kept anomaly detection separate from rule-based severity classification.
+- Documented a sample run that flagged four of 20 synthetic log entries, explaining the limitations of this demonstration rather than presenting the results as model accuracy.
+- Added automated tests, CodeQL scanning, and dependency monitoring.
+- Containerized the dashboard with a non-root runtime and health check; CI builds the image and tests CLI analysis and dashboard readiness.
+- Verified the Docker dashboard locally with sample log analysis and a CSV download.
+
+**Troubleshooting example:** When localhost refused to connect, I checked `docker ps -a` and found that no container existed. I started the image with port 8501 mapped to localhost, then verified the container was healthy and the dashboard worked.
+
+</details>
 
 ### ☁️ Serverless Intelligent Contact System
 
-AWS serverless contact application that validates submissions, classifies inquiries with rules, and stores them in DynamoDB.
+Serverless contact API that validates and classifies messages and stores them in DynamoDB. Uses AWS SAM infrastructure as code, least-privilege IAM, restricted CORS, API throttling, CloudWatch monitoring, and automated CI builds.
 
 **Stack:** Node.js, AWS Lambda, API Gateway, DynamoDB, AWS SAM, IAM, CloudWatch, GitHub Actions.
+
+[Live Demo](https://chassbarker.github.io/serverless-intelligent-contact-system/frontend/) | [GitHub](https://github.com/chassbarker/serverless-intelligent-contact-system)
+
+<details>
+<summary>Technical details and evidence</summary>
 
 - Built client-side and server-side validation with rule-based inquiry classification.
 - Defined infrastructure with AWS SAM, least-privilege permissions, restricted CORS, and API throttling. [AWS SAM template](https://github.com/chassbarker/serverless-intelligent-contact-system/blob/main/template.yaml).
 - Added privacy-conscious logging, DynamoDB encryption at rest, and a CloudWatch error alarm.
 - Automated Node.js tests, SAM lint validation, and application builds in CI; deployed the AWS backend separately from the credential-free CI workflow.
 
-[Live Demo](https://chassbarker.github.io/serverless-intelligent-contact-system/frontend/) | [GitHub](https://github.com/chassbarker/serverless-intelligent-contact-system)
+</details>
 
 ### FBI Public Case Explorer
 
-Python and Streamlit application adapted from an API coursework project that integrates the official FBI Wanted REST API to retrieve public case listings, including wanted persons, missing persons, and requests for information.
+Streamlit app adapted from API coursework, using the FBI Wanted REST API, Python requests, JSON parsing, filtered searches, pagination, five-minute caching, and resilient error handling.
 
-**Stack:** Python, Streamlit, Python requests library, REST APIs, JSON data handling.
+**Stack:** Python, Streamlit, REST APIs, JSON.
+
+[GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web) | [Official FBI API documentation](https://www.fbi.gov/wanted/api) | [REST API endpoint](https://api.fbi.gov/wanted/v1/list)
+
+<details>
+<summary>Technical details and evidence</summary>
 
 - Built an API integration with field office and poster classification filters, HTTP query parameters, pagination, and parsing of JSON responses.
 - Implemented five-minute request caching and form-based requests to reduce unnecessary API traffic.
 - Handled timeouts, HTTP and network errors, invalid JSON or response schemas, and empty search results.
 - Displays public case descriptions and links to official FBI listings; independently developed and not affiliated with the FBI.
 
-[GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web) | [Official FBI API documentation](https://www.fbi.gov/wanted/api) | [REST API endpoint](https://api.fbi.gov/wanted/v1/list)
-
-### Private Career Management & Analytics Application
-
-Personal full-stack career management application built with Python and Streamlit to organize job applications, interview preparation, documents, and career analytics.
-
-**Stack:** Python, Streamlit, SQLite, Supabase, PostgreSQL, pytest, GitHub Actions.
-
-- Built job tracking, matching and analytics modules, interview review tools, and document-generation and export workflows.
-- Developed a Supabase-backed cloud storage adapter and PostgreSQL schema migrations with owner-scoped Row Level Security policies, alongside local SQLite persistence.
-- Added automated tests for matching, analytics, cloud storage, data handling, compensation, and interview workflows, with GitHub Actions CI.
-- Designed the project to keep personal career information private; any public demonstration would use synthetic data.
-
-*Private repository. Source code and personal records are not publicly shared; cloud deployment and remote security-policy validation are not claimed here.*
-
-## Project in Development
-
-### Career HQ | Career Management Platform
-
-A responsive career-management frontend prototype with a documented roadmap for a full-stack application.
-
-- Built a responsive landing page, design system, and mobile navigation; documented releases and development changes.
-- Developed product requirements, system architecture, database design, security planning, accessibility guidelines, coding standards, and a phased roadmap.
-- Planned Supabase Authentication, PostgreSQL, Row Level Security, AWS integrations, and AI-assisted career tools. These backend and AI features are not yet implemented in this public prototype.
-
-[Live frontend demo](https://chassbarker.github.io/career-hq/) | [GitHub](https://github.com/chassbarker/career-hq) | [Architecture documentation](https://github.com/chassbarker/career-hq/blob/main/docs/SYSTEM_ARCHITECTURE.md)
+</details>
 
 ## Academic Cloud and Data Engineering Projects
 
 ### Big Data Analytics | Northwest Vista College
+
+- Investigated an OpenSearch issue and verified **19 indexed records** using the AWS CLI; recognized by Professor Matthew Burch for independent troubleshooting.
+- Built streaming data workflows and validated sensor records after a schema change; queried **344,912 sales records** in Redshift.
+
+<details>
+<summary>Data engineering tools and coursework evidence</summary>
 
 - Troubleshot an OpenSearch Dashboards failure after Amazon Cognito sign-in by investigating Amazon Data Firehose delivery and Lambda transformation settings. Used the AWS CLI to confirm 19 web server log records were indexed. Recognized by Professor Matthew Burch for independent troubleshooting.
 - Configured a streaming data pipeline with Amazon Kinesis Data Streams, AWS Glue, Apache Hudi, and Amazon S3. Validated four simulated sensor records in Amazon Athena after a schema change.
 - Processed partitioned log datasets using Amazon EMR, Apache Hive, and Hadoop; queried 344,912 sales records in Amazon Redshift.
 - Used AWS Step Functions and Athena for data-processing workflows.
 
+</details>
+
 ### AWS Cloud Security Builder Project | NETC 4388 Capstone
+
+- Designed AWS network and security infrastructure; migrated a MariaDB database to RDS, preserving **all 25 original orders** and validating new orders after migration.
+
+<details>
+<summary>Cloud architecture and migration details</summary>
 
 - Built an AWS VPC with public and private subnets, route tables, security groups, and a bastion host.
 - Configured S3 bucket policies, versioning, access logging, and server-side encryption.
 - Migrated a MariaDB application database to Amazon RDS, preserving all 25 original orders and verifying that the application could place new orders after migration.
 - Documented the infrastructure setup and test results.
 
+</details>
+
+## Professional Experience
+
+**Web Development Intern | Public Alliance | Hybrid | June 2025 to May 2026**
+
+- Built and tested a client-editable WordPress carousel using PHP and Advanced Custom Fields, approved and deployed to production.
+- Recognized by a managing partner for independently finding, fixing and verifying a website issue.
+
+<details>
+<summary>Additional internship accomplishments and tools</summary>
+
+Completed an 11-month hybrid internship, including the summer cooperative education experience, using WordPress, Elementor, ACF, PHP, HTML, CSS, and JavaScript.
+
+- Built and tested a client-editable WordPress carousel for TRC4 using a custom PHP shortcode and Advanced Custom Fields; the feature was approved and deployed to production.
+- Created a TRC4 banner that the team used and supported Sitterle Homes website maintenance.
+- Independently reviewed website functionality, tested links and buttons, identified a broken link, and verified the fix. Recognized by a managing partner for initiative and independent problem-solving.
+- Supported Milberger’s content and on-page SEO updates, improving internal links and image alt text with SmartCrawl.
+
+</details>
+
+**Remote work | QVC | Customer Order Specialist | May 2020 to January 2024**  
+Resolved order and account discrepancies using multiple software applications in a fully remote environment. This experience, combined with my hybrid internship, developed my ability to work independently and collaborate with distributed teams.
+
+## Additional Projects
+
+### Private Career Management & Analytics Application
+
+Private Python and Streamlit application for job tracking, matching analytics, interview review, and document generation, with Supabase storage integration, SQL migrations, and automated tests.
+
+**Stack:** Python, Streamlit, SQLite, Supabase, PostgreSQL, pytest, GitHub Actions.
+
+*Private repository. Source code and personal records are not publicly shared; cloud deployment and remote security-policy validation are not claimed here.*
+
+<details>
+<summary>Implementation details</summary>
+
+- Built job tracking, matching and analytics modules, interview review tools, and document-generation and export workflows.
+- Developed a Supabase-backed cloud storage adapter and PostgreSQL schema migrations with owner-scoped Row Level Security policies, alongside local SQLite persistence.
+- Added automated tests for matching, analytics, cloud storage, data handling, compensation, and interview workflows, with GitHub Actions CI.
+- Designed the project to keep personal career information private; any public demonstration would use synthetic data.
+
+</details>
+
+### Career HQ | Career Management Platform (in development)
+
+Responsive career-management frontend prototype with system architecture, design documentation, and a roadmap. Supabase, AWS, and AI features are planned, not yet implemented in the public prototype.
+
+[Live frontend demo](https://chassbarker.github.io/career-hq/) | [GitHub](https://github.com/chassbarker/career-hq) | [Architecture documentation](https://github.com/chassbarker/career-hq/blob/main/docs/SYSTEM_ARCHITECTURE.md)
+
+<details>
+<summary>Development roadmap and design documentation</summary>
+
+- Built a responsive landing page, design system, and mobile navigation; documented releases and development changes.
+- Developed product requirements, system architecture, database design, security planning, accessibility guidelines, coding standards, and a phased roadmap.
+- Planned Supabase Authentication, PostgreSQL, Row Level Security, AWS integrations, and AI-assisted career tools. These backend and AI features are not yet implemented in this public prototype.
+
+</details>
+
 ## Technical Skills
+
+<details>
+<summary>Full technical skills inventory</summary>
 
 | Area | Tools and experience |
 | --- | --- |
@@ -140,18 +208,7 @@ A responsive career-management frontend prototype with a documented roadmap for 
 
 **Continuing to learn:** Docker, Kubernetes, cloud automation, and DevOps workflows.
 
-## Professional Experience
-
-**Web Development Intern | Public Alliance | Hybrid | June 2025 to May 2026**  
-Completed an 11-month hybrid internship, including the summer cooperative education experience, using WordPress, Elementor, ACF, PHP, HTML, CSS, and JavaScript.
-
-- Built and tested a client-editable WordPress carousel for TRC4 using a custom PHP shortcode and Advanced Custom Fields; the feature was approved and deployed to production.
-- Created a TRC4 banner that the team used and supported Sitterle Homes website maintenance.
-- Independently reviewed website functionality, tested links and buttons, identified a broken link, and verified the fix. Recognized by a managing partner for initiative and independent problem-solving.
-- Supported Milberger’s content and on-page SEO updates, improving internal links and image alt text with SmartCrawl.
-
-**Remote work | QVC | Customer Order Specialist | May 2020 to January 2024**  
-Resolved order and account discrepancies using multiple software applications in a fully remote environment. This experience, combined with my hybrid internship, developed my ability to work independently and collaborate with distributed teams.
+</details>
 
 ## Education and Credentials
 
@@ -164,6 +221,9 @@ Resolved order and account discrepancies using multiple software applications in
   - Earned seven AWS Academy digital badges.
 - **Associate of Applied Science, Digital Media** | August 15, 2025 | Cum Laude
 - **Level 1 Certificate, Digital Media** | August 15, 2025
+
+<details>
+<summary>Additional awards, honors, college involvement and coursework</summary>
 
 **Occupational Skills Awards**
 
@@ -192,6 +252,15 @@ Resolved order and account discrepancies using multiple software applications in
 Hands-on coursework includes cloud architecture and operations, SageMaker machine learning, and analytics with Athena, Glue, Redshift, EMR, and Hive.
 
 [Amazon Lex Appointment Chatbot video demo](https://www.youtube.com/watch?v=0P_Qbqcrrw4)
+
+</details>
+
+## AWS Academy Digital Badges
+
+**Data Engineering · Machine Learning for NLP · Cloud Architecting · Cloud Operations · Cloud Security Foundations · Engineering Operations Technicians · Machine Learning Foundations**
+
+<details>
+<summary>View all seven AWS Academy badges and credential links</summary>
 
 <div align="center">
 
@@ -281,6 +350,7 @@ Hands-on coursework includes cloud architecture and operations, SageMaker machin
 
 </div>
 
+</details>
 
 ---
 
