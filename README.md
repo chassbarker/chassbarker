@@ -4,7 +4,7 @@
 
 I'm a self-directed problem solver and Cloud Computing graduate with honors from Northwest Vista College, with a 3.72 cumulative GPA, a 4.00 upper-division Cloud Computing GPA, and seven AWS Academy digital badges.
 
-I'm passionate about troubleshooting, automation, and solving complex technical problems. My hands-on experience spans cloud engineering, data engineering, DevOps, AI applications, software development, and automated testing, including independent projects built with Python, AWS, and GitHub Actions.
+I'm passionate about troubleshooting, automation, and solving complex technical problems. My hands-on experience spans cloud engineering, data engineering, DevOps, AI applications, software development, and automated testing. I've built independent applications using Python, AWS, REST APIs, Supabase and PostgreSQL, Terraform and AWS SAM for infrastructure as code, and GitHub Actions for automated testing and deployment.
 
 I also completed an 11-month hybrid web development internship, where I independently solved technical challenges and developed client-facing solutions deployed to production.
 
@@ -28,6 +28,8 @@ Python ML pipeline that flags unusual system logs with Isolation Forest and assi
 **Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, pytest, GitHub Actions.
 
 - Built an interactive dashboard with sample, paste, and upload inputs, adjustable detection settings, and CSV/JSON exports.
+- Extracted six numeric features with configurable Isolation Forest thresholds and a fixed random seed for repeatable runs; kept anomaly detection separate from rule-based severity classification.
+- Documented a sample run that flagged four of 20 synthetic log entries, explaining the limitations of this demonstration rather than presenting the results as model accuracy.
 - Added automated tests, CodeQL scanning, and dependency monitoring.
 - Containerized the dashboard with a non-root runtime and health check; CI builds the image and tests CLI analysis and dashboard readiness.
 - Verified the Docker dashboard locally with sample log analysis and a CSV download.
@@ -42,10 +44,11 @@ Full-stack appointment application with Supabase authentication and PostgreSQL, 
 
 **Stack:** JavaScript, HTML/CSS, Supabase, PostgreSQL, AWS Lambda, API Gateway, Terraform, IAM, CloudWatch, GitHub Actions, Python, Selenium WebDriver.
 
-- Built appointment CRUD, search/filtering, date validation, and user-specific access through Row Level Security.
-- Added conversational booking, rescheduling, and cancellation with explicit confirmation.
-- Defined the AWS API and Lambda infrastructure with Terraform and added CloudWatch logging.
-- Added automated application and scheduling tests with GitHub Actions CI.
+- Built appointment CRUD, search/filtering, date validation, Supabase Auth (registration, login, password recovery), and user-specific data access through PostgreSQL Row Level Security. [Database schema and RLS](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/supabase.sql).
+- Designed relational tables for appointments, providers, weekly availability, and time off; implemented database-level overlap prevention and scheduling constraints through SQL migrations. [Scheduling conflict migration](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/migration-prevent-scheduling-conflicts.sql).
+- Added conversational booking, rescheduling, and cancellation with explicit confirmation and accessibility features including keyboard navigation and live status feedback.
+- Defined AWS Lambda, API Gateway HTTP API, IAM execution roles, CloudWatch log retention, throttling, and deployment configuration with version-controlled Terraform infrastructure as code. [Terraform configuration](https://github.com/chassbarker/ai-appointment-scheduler/tree/main/infrastructure/terraform).
+- Added automated application and scheduling tests with GitHub Actions CI and a separate GitHub Pages deployment workflow for the static frontend. [GitHub Actions workflows](https://github.com/chassbarker/ai-appointment-scheduler/tree/main/.github/workflows).
 - Developed and ran five Python Selenium WebDriver checks in Microsoft Edge covering navigation, login-field visibility, and required-field form validation; documented and troubleshot browser automation failures. [View Selenium tests](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/test_selenium.py).
 - Expanded browser automation with an authenticated Selenium end-to-end test that logs in, creates, edits, and cancels a test appointment, then verifies the resulting history. Added demo-friendly pauses and best-effort credential masking; the local recording-mode test passed in about 26 seconds. [View Selenium E2E Test Code](https://github.com/chassbarker/ai-appointment-scheduler/blob/main/tests/test_selenium_e2e.py). [Watch the Selenium E2E video demo](https://youtu.be/46lEfgx2a-s).
 
@@ -60,22 +63,36 @@ AWS serverless contact application that validates submissions, classifies inquir
 **Stack:** Node.js, AWS Lambda, API Gateway, DynamoDB, AWS SAM, IAM, CloudWatch, GitHub Actions.
 
 - Built client-side and server-side validation with rule-based inquiry classification.
-- Defined infrastructure with AWS SAM, least-privilege permissions, restricted CORS, and API throttling.
-- Added privacy-conscious logging and CloudWatch error monitoring.
-- Automated Node.js tests, SAM validation, and application builds in CI.
+- Defined infrastructure with AWS SAM, least-privilege permissions, restricted CORS, and API throttling. [AWS SAM template](https://github.com/chassbarker/serverless-intelligent-contact-system/blob/main/template.yaml).
+- Added privacy-conscious logging, DynamoDB encryption at rest, and a CloudWatch error alarm.
+- Automated Node.js tests, SAM lint validation, and application builds in CI; deployed the AWS backend separately from the credential-free CI workflow.
 
 [Live Demo](https://chassbarker.github.io/serverless-intelligent-contact-system/frontend/) | [GitHub](https://github.com/chassbarker/serverless-intelligent-contact-system)
 
 ### FBI Public Case Explorer
 
-Python and Streamlit application adapted from an API coursework project that retrieves public case listings from the FBI's REST API.
+Python and Streamlit application adapted from an API coursework project that integrates the official FBI Wanted REST API to retrieve public case listings, including wanted persons, missing persons, and requests for information.
 
-**Stack:** Python, Streamlit, REST APIs.
+**Stack:** Python, Streamlit, Python requests library, REST APIs, JSON data handling.
 
-- Implemented field office search, pagination, request caching, and error handling.
-- Displays case descriptions and links to official FBI listings.
+- Built an API integration with field office and poster classification filters, HTTP query parameters, pagination, and parsing of JSON responses.
+- Implemented five-minute request caching and form-based requests to reduce unnecessary API traffic.
+- Handled timeouts, HTTP and network errors, invalid JSON or response schemas, and empty search results.
+- Displays public case descriptions and links to official FBI listings; independently developed and not affiliated with the FBI.
 
-[GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web)
+[GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web) | [Official FBI API documentation](https://www.fbi.gov/wanted/api) | [REST API endpoint](https://api.fbi.gov/wanted/v1/list)
+
+## Project in Development
+
+### Career HQ | Career Management Platform
+
+A responsive career-management frontend prototype with a documented roadmap for a full-stack application.
+
+- Built a responsive landing page, design system, and mobile navigation; documented releases and development changes.
+- Developed product requirements, system architecture, database design, security planning, accessibility guidelines, coding standards, and a phased roadmap.
+- Planned Supabase Authentication, PostgreSQL, Row Level Security, AWS integrations, and AI-assisted career tools. These backend and AI features are not yet implemented in this public prototype.
+
+[Live frontend demo](https://chassbarker.github.io/career-hq/) | [GitHub](https://github.com/chassbarker/career-hq) | [Architecture documentation](https://github.com/chassbarker/career-hq/blob/main/docs/SYSTEM_ARCHITECTURE.md)
 
 ## Academic Cloud and Data Engineering Projects
 
