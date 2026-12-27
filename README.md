@@ -1,10 +1,16 @@
 # Hi, I'm Chassidy Barker 👋
 
-### Cloud Computing | AWS | AI Applications | DevOps | Software Development
+### Cloud Computing | Data Engineering | AWS | DevOps | AI Applications | Software Development
 
-I'm a self-directed problem solver and Cloud Computing graduate in San Antonio. I earned my Bachelor of Applied Technology in Cloud Computing with honors from Northwest Vista College in December 2026, with a 3.7 GPA. I love technology and get a little obsessed with solving problems! Alongside my coursework, I've built three independent applications using Python, AWS, automated testing, and GitHub Actions.
+I'm a self-directed problem solver and Cloud Computing graduate with honors from Northwest Vista College, with a 3.72 cumulative GPA, a 4.00 upper-division Cloud Computing GPA, and seven AWS Academy digital badges.
 
-I also bring an 11-month web development internship and over four years of remote work experience. I'm looking for early-career cloud, DevOps, AI, or software development opportunities in San Antonio or remotely.
+I'm passionate about troubleshooting, automation, and solving complex technical problems. My hands-on experience spans cloud engineering, data engineering, DevOps, AI applications, software development, and automated testing, including independent projects built with Python, AWS, and GitHub Actions.
+
+I also completed an 11-month hybrid web development internship, where I independently solved technical challenges and developed client-facing solutions deployed to production.
+
+I believe in understanding the root cause of problems, following industry best practices, thoroughly testing solutions, and continuously improving. I love technology and get a little obsessed with solving problems!
+
+I'm seeking early-career cloud, data engineering, DevOps, AI, or software development opportunities in San Antonio or remotely.
 
 [Portfolio](https://www.chassidybarker.com/) | [LinkedIn](https://www.linkedin.com/in/chassidybarker) | [Credly](https://www.credly.com/users/chassidy-barker) | [Email](mailto:chassidybarker@gmail.com)
 
@@ -55,34 +61,72 @@ AWS serverless contact application that validates submissions, classifies inquir
 
 [Live Demo](https://chassbarker.github.io/serverless-intelligent-contact-system/frontend/) | [GitHub](https://github.com/chassbarker/serverless-intelligent-contact-system)
 
+### FBI Public Case Explorer
+
+Python and Streamlit application adapted from an API coursework project that retrieves public case listings from the FBI's REST API.
+
+**Stack:** Python, Streamlit, REST APIs.
+
+- Implemented field office search, pagination, request caching, and error handling.
+- Displays case descriptions and links to official FBI listings.
+
+[GitHub](https://github.com/chassbarker/fbi-wanted-lookup-web)
+
+## Academic Cloud and Data Engineering Projects
+
+### Big Data Analytics | Northwest Vista College
+
+- Troubleshot an OpenSearch Dashboards failure after Amazon Cognito sign-in by investigating Amazon Data Firehose delivery and Lambda transformation settings. Used the AWS CLI to confirm 19 web server log records were indexed. Recognized by Professor Matthew Burch for independent troubleshooting.
+- Configured a streaming data pipeline with Amazon Kinesis Data Streams, AWS Glue, Apache Hudi, and Amazon S3. Validated four simulated sensor records in Amazon Athena after a schema change.
+- Processed partitioned log datasets using Amazon EMR, Apache Hive, and Hadoop; queried 344,912 sales records in Amazon Redshift.
+- Used AWS Step Functions and Athena for data-processing workflows.
+
+### AWS Cloud Security Builder Project | NETC 4388 Capstone
+
+- Built an AWS VPC with public and private subnets, route tables, security groups, and a bastion host.
+- Configured S3 bucket policies, versioning, access logging, and server-side encryption.
+- Migrated a MariaDB application database to Amazon RDS, preserving all 25 original orders and verifying that the application could place new orders after migration.
+- Documented the infrastructure setup and test results.
+
 ## Technical Skills
 
 | Area | Tools and experience |
 | --- | --- |
-| Languages | Python, JavaScript, SQL, PHP, HTML, CSS |
-| Cloud and data | AWS Lambda, API Gateway, DynamoDB, IAM, CloudWatch, S3, Supabase, PostgreSQL |
-| Development and DevOps | Docker, Terraform, AWS SAM, Git, GitHub Actions, Linux, Selenium WebDriver (Python), automated testing |
-| AI and applications | scikit-learn, Isolation Forest, Streamlit, Amazon Lex |
-| Web development | WordPress, Elementor, responsive interfaces |
-| AI developer tools | ChatGPT, GitHub Copilot, OpenAI Codex |
+| Programming and scripting | Python, JavaScript, SQL, PHP, Bash, PowerShell, Node.js, HTML, CSS |
+| Cloud infrastructure and security | AWS EC2, VPC, subnets, route tables, NAT gateways, security groups, bastion hosts, IAM, S3, RDS, CloudWatch, encryption, least-privilege access, PostgreSQL Row Level Security, CORS |
+| Data engineering and analytics | PostgreSQL, MariaDB, AWS Glue, Athena, Redshift, EMR, Step Functions, Amazon Data Firehose, Kinesis Data Streams, OpenSearch Service, Apache Hudi, Hive, Hadoop, ETL, streaming and distributed processing, data transformation and validation |
+| DevOps and automation | Docker, Terraform, AWS SAM, CloudFormation, Git, GitHub, GitHub Actions, CI/CD, infrastructure as code, Linux, SSH, AWS CLI |
+| Applications and APIs | AWS Lambda, API Gateway, DynamoDB, Supabase, Supabase Auth, Amazon Cognito, REST APIs, WordPress, Elementor, ACF, custom PHP shortcodes, responsive interfaces |
+| Software testing | Selenium WebDriver (Python), pytest, Node.js test runner, Mocha, Chai, automated browser and backend testing, Docker smoke tests, API testing, regression testing, manual functional and end-to-end testing |
+| Machine learning and conversational AI | scikit-learn, Isolation Forest, NumPy, Streamlit, Amazon Lex, Amazon SageMaker |
+| Troubleshooting and engineering practices | Root cause analysis, log analysis, debugging, system monitoring, technical documentation, independent problem-solving |
+| Web hosting and domains | GitHub Pages, Streamlit Community Cloud, DNS, Apache HTTP Server, SSL/TLS, HTTPS |
+| Developer tools | Visual Studio Code, ChatGPT, GitHub Copilot, OpenAI Codex |
 
 **Continuing to learn:** Docker, Kubernetes, cloud automation, and DevOps workflows.
 
 ## Professional Experience
 
-**Web Development Intern | Public Alliance**  
-Completed an 11-month internship, including the summer cooperative education experience, using WordPress, Elementor, ACF, PHP, HTML, CSS, and JavaScript.
+**Web Development Intern | Public Alliance | Hybrid | June 2025 to May 2026**  
+Completed an 11-month hybrid internship, including the summer cooperative education experience, using WordPress, Elementor, ACF, PHP, HTML, CSS, and JavaScript.
 
-- Created a TRC4 banner that the team used and developed responsive features approved for production.
-- Supported Sitterle Homes website maintenance and Milberger’s content and SEO updates.
+- Built and tested a client-editable WordPress carousel for TRC4 using a custom PHP shortcode and Advanced Custom Fields; the feature was approved and deployed to production.
+- Created a TRC4 banner that the team used and supported Sitterle Homes website maintenance.
+- Independently reviewed website functionality, tested links and buttons, identified a broken link, and verified the fix. Recognized by a managing partner for initiative and independent problem-solving.
+- Supported Milberger’s content and on-page SEO updates, improving internal links and image alt text with SmartCrawl.
 
-**Remote work:** Over four years as a Customer Order Specialist with QVC.
+**Remote work | QVC | Customer Order Specialist | May 2020 to January 2024**  
+Resolved order and account discrepancies using multiple software applications in a fully remote environment. This experience, combined with my hybrid internship, developed my ability to work independently and collaborate with distributed teams.
 
 ## Education and Credentials
 
 **Northwest Vista College | San Antonio, TX**
 
-- **Bachelor of Applied Technology, Cloud Computing** | December 2026 | Graduated with Honors | GPA: 3.7/4.0
+- **Bachelor of Applied Technology, Cloud Computing** | December 2026 | Graduated with Honors
+  - Cumulative GPA: 3.72/4.00
+  - Upper-division Cloud Computing GPA: 4.00/4.00
+  - Maintained a 4.00 GPA across the final 50 credit hours.
+  - Earned seven AWS Academy digital badges.
 - **Associate of Applied Science, Digital Media** | August 15, 2025 | Cum Laude
 - **Level 1 Certificate, Digital Media** | August 15, 2025
 
