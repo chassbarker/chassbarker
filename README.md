@@ -14,6 +14,11 @@ I'm seeking early-career cloud, data engineering, DevOps, AI, or software develo
 
 [Portfolio](https://www.chassidybarker.com/) | [LinkedIn](https://www.linkedin.com/in/chassidybarker) | [Credly](https://www.credly.com/users/chassidy-barker) | [Email](mailto:chassidybarker@gmail.com)
 
+## Video Demonstrations
+
+- [Python and Selenium End-to-End Automation](https://youtu.be/46lEfgx2a-s): Automated sign-in, appointment creation, editing, cancellation, and verification against the deployed AI Appointment Scheduler.
+- [Amazon Lex AI Appointment Chatbot](https://www.youtube.com/watch?v=0P_Qbqcrrw4): Demonstration of my academic conversational appointment-booking project using Amazon Lex, AWS Lambda, and Amazon Cognito.
+
 ## Featured Projects
 
 ### 🔎 AI Log Anomaly Detector
