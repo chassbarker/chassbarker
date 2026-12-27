@@ -6,7 +6,7 @@ I'm a self-directed problem solver and Cloud Computing graduate with honors from
 
 **3.72 cumulative GPA | 4.00 upper-division GPA | 7 AWS Academy badges | 11-month hybrid web development internship**
 
-**Core technologies:** AWS, Python, SQL, JavaScript, Supabase, PostgreSQL, Terraform, Docker, REST APIs, GitHub Actions, Selenium, and pytest.
+**Core technologies:** AWS, Python, SQL, JavaScript, Supabase, PostgreSQL, Terraform, Docker, Docker Compose, NGINX, REST APIs, GitHub Actions, Selenium, and pytest.
 
 I'm seeking early-career cloud, data engineering, DevOps, AI, or software development roles in San Antonio or remotely.
 
@@ -44,11 +44,11 @@ The conversational interface uses a deterministic flow; connecting an AI languag
 
 ### 🔎 AI Log Anomaly Detector
 
-ML log analysis pipeline using Isolation Forest, separate rule-based severity classification, and a Streamlit dashboard with CSV/JSON exports. Includes a non-root Docker container, automated tests, CodeQL, and dependency monitoring.
+ML log analysis pipeline using Isolation Forest, separate rule-based severity classification, and a Streamlit dashboard with CSV/JSON exports. Includes a non-root Docker container, CI testing and security scanning, plus a two-replica NGINX load-balancing and resilience lab.
 
-**Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, pytest, GitHub Actions.
+**Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, Docker Compose, NGINX, pytest, GitHub Actions.
 
-[Live Demo](https://chass-ai-log-anomaly-detector.streamlit.app/) | [GitHub](https://github.com/chassbarker/ai-log-anomaly-detector)
+[Live Demo](https://chass-ai-log-anomaly-detector.streamlit.app/) | [GitHub](https://github.com/chassbarker/ai-log-anomaly-detector) | [Load-balancing lab](https://github.com/chassbarker/ai-log-anomaly-detector/blob/main/docs/load-balancing-lab.md)
 
 <details>
 <summary>Technical details and evidence</summary>
@@ -59,6 +59,8 @@ ML log analysis pipeline using Isolation Forest, separate rule-based severity cl
 - Added automated tests, CodeQL scanning, and dependency monitoring.
 - Containerized the dashboard with a non-root runtime and health check; CI builds the image and tests CLI analysis and dashboard readiness.
 - Verified the Docker dashboard locally with sample log analysis and a CSV download.
+- Added a local Docker Compose resilience lab with two Streamlit replicas, NGINX reverse proxy, cookie-based session affinity, WebSocket forwarding, and non-root containers.
+- GitHub Actions verified distribution across both replicas (27 and 21 of 48 independent sessions), successful WebSocket handshakes, and request recovery when one replica was stopped. After restoration, traffic returned to both replicas. [Passing workflow](https://github.com/chassbarker/ai-log-anomaly-detector/actions/runs/52035876372). This single-host lab does not claim production high availability or preservation of active sessions during failure.
 
 **Troubleshooting example:** When localhost refused to connect, I checked `docker ps -a` and found that no container existed. I started the image with port 8501 mapped to localhost, then verified the container was healthy and the dashboard worked.
 
@@ -198,9 +200,9 @@ Responsive career-management frontend prototype with system architecture, design
 | Programming and scripting | Python, JavaScript, SQL, PHP, Bash, PowerShell, Node.js, HTML, CSS |
 | Cloud infrastructure and security | AWS EC2, VPC, subnets, route tables, NAT gateways, security groups, bastion hosts, IAM, S3, RDS, CloudWatch, encryption, least-privilege access, PostgreSQL Row Level Security, CORS |
 | Data engineering and analytics | PostgreSQL, MariaDB, AWS Glue, Athena, Redshift, EMR, Step Functions, Amazon Data Firehose, Kinesis Data Streams, OpenSearch Service, Apache Hudi, Hive, Hadoop, ETL, streaming and distributed processing, data transformation and validation |
-| DevOps and automation | Docker, Terraform, AWS SAM, CloudFormation, Git, GitHub, GitHub Actions, CI/CD, infrastructure as code, Linux, SSH, AWS CLI |
+| DevOps and automation | Docker, Docker Compose, NGINX, Terraform, AWS SAM, CloudFormation, Git, GitHub, GitHub Actions, CI/CD, infrastructure as code, Linux, SSH, AWS CLI, load balancing, health checks, session affinity, reverse proxy configuration, failover and recovery testing |
 | Applications and APIs | AWS Lambda, API Gateway, DynamoDB, Supabase, Supabase Auth, Amazon Cognito, REST APIs, WordPress, Elementor, ACF, custom PHP shortcodes, responsive interfaces |
-| Software testing | Selenium WebDriver (Python), pytest, Node.js test runner, Mocha, Chai, automated browser and backend testing, Docker smoke tests, API testing, regression testing, manual functional and end-to-end testing |
+| Software testing | Selenium WebDriver (Python), pytest, Node.js test runner, Mocha, Chai, automated browser and backend testing, Docker smoke tests, load-balancing integration tests, WebSocket handshake testing, API testing, regression testing, manual functional and end-to-end testing |
 | Machine learning and conversational AI | scikit-learn, Isolation Forest, NumPy, Streamlit, Amazon Lex, Amazon SageMaker |
 | Troubleshooting and engineering practices | Root cause analysis, log analysis, debugging, system monitoring, technical documentation, independent problem-solving |
 | Web hosting and domains | GitHub Pages, Streamlit Community Cloud, DNS, Apache HTTP Server, SSL/TLS, HTTPS |
