@@ -21,7 +21,7 @@ I'm seeking early-career cloud, data engineering, DevOps, AI, or software develo
 
 ### 🤖 AI Appointment Scheduler V2.0
 
-Full-stack scheduling app with Supabase Auth, PostgreSQL Row Level Security, database conflict prevention, AWS Lambda, API Gateway, Terraform, and GitHub Actions CI/CD. The Python Selenium end-to-end workflow passed in about 26 seconds. The conversational interface is rules-based, with LLM integration planned.
+Full-stack scheduling app with Supabase Auth, PostgreSQL Row Level Security, database conflict prevention, AWS Lambda, API Gateway, Terraform, and GitHub Actions CI/CD. I kept authorization and overlap prevention at the database boundary rather than relying on browser validation alone. Five local Selenium smoke checks passed; a separate recorded end-to-end workflow verified create, edit, and cancel in about 26 seconds. The conversational interface is rules-based, with LLM integration planned.
 
 **Stack:** JavaScript, HTML/CSS, Supabase, PostgreSQL, AWS, Terraform, Python, Selenium.
 
@@ -44,7 +44,7 @@ The conversational interface uses a deterministic flow; connecting an AI languag
 
 ### 🔎 AI Log Anomaly Detector
 
-ML log analysis pipeline using Isolation Forest, separate rule-based severity classification, and a Streamlit dashboard with CSV/JSON exports. Includes a non-root Docker container, CI testing and security scanning, plus a two-replica NGINX load-balancing and resilience lab.
+ML log analysis pipeline using Isolation Forest and separate rule-based severity classification so outlier detection does not imply incident severity. A sample run flagged 4 of 20 synthetic entries (not an accuracy score). The two-replica NGINX/Docker Compose lab distributed 48 independent sessions across both replicas and verified recovery of subsequent requests after one stopped. Includes Streamlit, CSV/JSON exports, a non-root Docker container, CI testing and security scanning.
 
 **Stack:** Python, scikit-learn, NumPy, Streamlit, Docker, Docker Compose, NGINX, pytest, GitHub Actions.
 
@@ -68,7 +68,7 @@ ML log analysis pipeline using Isolation Forest, separate rule-based severity cl
 
 ### ☁️ Serverless Intelligent Contact System
 
-Serverless contact API that validates and classifies messages and stores them in DynamoDB. Uses AWS SAM infrastructure as code, least-privilege IAM, restricted CORS, API throttling, CloudWatch monitoring, and automated CI builds.
+Serverless contact API that validates and classifies messages before storing them in on-demand DynamoDB. I used a serverless design for intermittent traffic and isolated the rule-based classifier for future changes. The repository defines 14 automated Node.js test cases, including invalid-request rejection and safe database-error responses using a mock client. Uses AWS SAM, least-privilege IAM, restricted CORS, throttling and CloudWatch.
 
 **Stack:** Node.js, AWS Lambda, API Gateway, DynamoDB, AWS SAM, IAM, CloudWatch, GitHub Actions.
 
@@ -86,7 +86,7 @@ Serverless contact API that validates and classifies messages and stores them in
 
 ### FBI Public Case Explorer
 
-Streamlit app adapted from API coursework, using the FBI Wanted REST API, Python requests, JSON parsing, filtered searches, pagination, five-minute caching, and resilient error handling.
+Streamlit app adapted from API coursework using the FBI Wanted REST API. Form-based searches and five-minute caching avoid unnecessary repeated API calls; the code includes 56 named office choices, pagination, response validation and a 15-second request timeout.
 
 **Stack:** Python, Streamlit, REST APIs, JSON.
 
@@ -137,7 +137,7 @@ Streamlit app adapted from API coursework, using the FBI Wanted REST API, Python
 
 **Web Development Intern | Public Alliance | Hybrid | June 2025 to May 2026**
 
-- Built and tested a client-editable WordPress carousel using PHP and Advanced Custom Fields, approved and deployed to production.
+- Built and tested a client-editable WordPress carousel using PHP and Advanced Custom Fields so the client could update images and buttons within WordPress instead of editing source code. The feature was approved and deployed to production.
 - Recognized by a managing partner for independently finding, fixing and verifying a website issue.
 
 <details>
